@@ -10,7 +10,7 @@ namespace ProdutoApi.Models
     public class Produto
     {
         [Key]
-        public int id { get; set; }
+        public int Id { get; set; }
 
         [Required(ErrorMessage = "O nome é obrigatório")]
         [StringLength(100, MinimumLength = 3,
